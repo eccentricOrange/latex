@@ -1,0 +1,14 @@
+# Build and Output artifacts
+out/
+build/
+
+# Core OS/Editor artifacts
+.DS_Store
+.vscode/
+
+# Backup files
+*.bak
+*.sav
+*lock*
+exp*
+.fuse*

@@ -1,0 +1,36 @@
+{
+    "name": "HITL CoRL LaTeX Workspace",
+    "build": {
+        "dockerfile": "Dockerfile"
+    },
+    "remoteUser": "texlive",
+    "features": {
+        "ghcr.io/devcontainers/features/git:1": {},
+        "ghcr.io/devcontainers/features/github-cli:1": {}
+    },
+    "customizations": {
+        "vscode": {
+            "extensions": [
+                "James-Yu.latex-workshop"
+            ],
+            "settings": {
+                "latex-workshop.latex.outDir": "%WORKSPACE_FOLDER%/out",
+                "latex-workshop.view.pdf.viewer": "tab",
+                "latex-workshop.latex.tools": [
+                    {
+                        "name": "make",
+                        "command": "make",
+                        "args": ["all"]
+                    }
+                ],
+                "latex-workshop.latex.recipes": [
+                    {
+                        "name": "make",
+                        "tools": ["make"]
+                    }
+                ],
+                "latex-workshop.latex.autoBuild.run": "onFileChange"
+            }
+        }
+    }
+}
